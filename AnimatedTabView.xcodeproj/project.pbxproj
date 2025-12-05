@@ -7,11 +7,11 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		47CB17952EE152A900863C7C /* AnimatedTabView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnimatedTabView.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		47CB17952EE152A900863C7C /* AnimatedTabView.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = AnimatedTabView.app; path = "/Users/iqbalalahadad/Library/Mobile Documents/com~apple~CloudDocs/Development/MY LEARN BISMILLAH/AnimatedTabView/build/Debug/AnimatedTabView.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		47CB17972EE152A900863C7C /* AnimatedTabView */ = {
+		47CB17AE2EE1533400863C7C /* AnimatedTabView */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = AnimatedTabView;
 			sourceTree = "<group>";
@@ -32,17 +32,8 @@
 		47CB178C2EE152A900863C7C = {
 			isa = PBXGroup;
 			children = (
-				47CB17972EE152A900863C7C /* AnimatedTabView */,
-				47CB17962EE152A900863C7C /* Products */,
+				47CB17AE2EE1533400863C7C /* AnimatedTabView */,
 			);
-			sourceTree = "<group>";
-		};
-		47CB17962EE152A900863C7C /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				47CB17952EE152A900863C7C /* AnimatedTabView.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -61,7 +52,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				47CB17972EE152A900863C7C /* AnimatedTabView */,
+				47CB17AE2EE1533400863C7C /* AnimatedTabView */,
 			);
 			name = AnimatedTabView;
 			packageProductDependencies = (
@@ -95,7 +86,7 @@
 			mainGroup = 47CB178C2EE152A900863C7C;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 47CB17962EE152A900863C7C /* Products */;
+			productRefGroup = 47CB178C2EE152A900863C7C;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -264,7 +255,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
@@ -308,7 +299,7 @@
 				"INFOPLIST_KEY_UIStatusBarStyle[sdk=iphonesimulator*]" = UIStatusBarStyleDefault;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 26.1;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = "@executable_path/Frameworks";
 				"LD_RUNPATH_SEARCH_PATHS[sdk=macosx*]" = "@executable_path/../Frameworks";
 				MACOSX_DEPLOYMENT_TARGET = 26.1;
